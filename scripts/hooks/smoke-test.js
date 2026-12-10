@@ -42,13 +42,13 @@ if (!contextOf(session).includes("net10.0") || !contextOf(session).includes("cur
   console.error("SessionStart did not report target framework and LTS note", session);
   process.exit(1);
 }
-// Current published latest as of 2026-11-10: 10.0.15. Fail only on higher invented patches.
-if (/latest patch(?: seen)? is 10\.0\.1[6-9]|is 10\.0\.1[6-9]|is 10\.0\.2[0-9]/.test(contextOf(session))) {
-  console.error("SessionStart invented a patch beyond the published 10.0.15", session);
+// Current published latest as of 2026-12-08: 10.0.16. Fail only on higher invented patches.
+if (/latest patch(?: seen)? is 10\.0\.1[7-9]|is 10\.0\.1[7-9]|is 10\.0\.2[0-9]/.test(contextOf(session))) {
+  console.error("SessionStart invented a patch beyond the published 10.0.16", session);
   process.exit(1);
 }
-if (!contextOf(session).includes("10.0.15")) {
-  console.error("SessionStart did not mention current 10.0.15 patch", session);
+if (!contextOf(session).includes("10.0.16")) {
+  console.error("SessionStart did not mention current 10.0.16 patch", session);
   process.exit(1);
 }
 
