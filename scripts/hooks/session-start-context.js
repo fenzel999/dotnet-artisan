@@ -16,7 +16,7 @@ const path = require("path");
 const NET8_NET9_EOS = "2026-11-10";
 const NET10_EOS = "2028-11-14";
 const NET11_EOS = "2028-11-14";
-const POLICY_CHECKED = "2026-12-15";
+const POLICY_CHECKED = "2026-12-16";
 
 function readHookInput() {
   try {
